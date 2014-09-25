@@ -1,1 +1,1 @@
-[Commit View](CommitView)
+[Keyboard shortcuts](Shortcuts)
