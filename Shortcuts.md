@@ -2,17 +2,17 @@
 
 | Key  | Action |
 | ----- | --------- |
-| ? | Open cheat sheet  |
-| g f | Got to filter list view  |
-| g m | Go to modules view  |
-| g w | Got to 'Who Am I' view |
-| : q  | Logout  |
+| <kbd>?</kbd> | Open cheat sheet  |
+| <kbd>g</kbd> <kbd>f</kbd> | Got to filter list view  |
+| <kbd>g</kbd> <kbd>m</kbd> | Go to modules view  |
+| <kbd>g</kbd> <kbd>w</kbd> | Got to 'Who Am I' view |
+| <kbd>:</kbd> <kbd>q</kbd>  | Logout  |
 
 ## Commit List View
 
 | Key  | Action |
 | ----- | --------- |
-| up/down | navigates through commits  |
-| left/right | switch pages next/prev  |
-| enter  | navigate to current selected commit  |
+| <kbd>up</kbd> <kbd>down</kbd> | navigates through commits  |
+| <kbd>left</kbd> <kbd>right</kbd> | switch pages next/prev  |
+| <kbd>enter</kbd>  | navigate to current selected commit  |
 
